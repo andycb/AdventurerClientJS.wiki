@@ -19,7 +19,7 @@ To modify when the camera is available, on the printer go to Tools > Setting [si
 - Manual Mode – Camera: The camera will always be available and can be viewed the app, but the USB port cannot be used.
 - Manual Mode – USB: The camera cannot be used and will show “Not available” in the app, but the USB port can be used.
 
-# “Not available” or “Lost connection” Errors
-If the printer is set to USB mode, or set to Auto mode while not printing, the status page will show “Not available” under the camera row. If you’re viewing the camera feed and the print finishes while in Auto mode, you will see a connection lost message. 
+# “Not available” or “Lost connection to printer camera”
+If the printer is set to USB mode, or set to Auto mode while not printing, the status page will show “Not available” under the camera row. If you’re viewing the camera feed and the print finishes while in Auto mode, you will see a "lost connection to printer camera" message. 
 
 To change how the printer manages the camera, see the above section. If you believe you are seeing the message in error, please open an issue.
