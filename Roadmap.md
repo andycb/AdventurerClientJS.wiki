@@ -1,6 +1,6 @@
 This page shows the current roadmap to releasing new features into the app, it may be subject to change over time as new issues or suggestions are raised.
 
-# **v1.01. ** ([Shipped](https://github.com/andycb/AdventurerClientJS/releases/tag/v1.0.104))
+# **v1.0** ([Shipped](https://github.com/andycb/AdventurerClientJS/releases/tag/v1.0.104))
 - Show printer state
 - Send file to printer
 - Debugging monitor
