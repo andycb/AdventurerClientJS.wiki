@@ -15,6 +15,7 @@ This page shows the current roadmap to releasing new features into the app, it m
 - Performance issues with camera when app is left running (#34)
 - Eror logging
 - Loading Spinner is sometimes not shown when transferring very large files (#25)
+- Pause / cancel print job buttons
 
 # **v1.3** (Proposed)
 - Last IP address auto fill (#27)
