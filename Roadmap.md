@@ -10,7 +10,7 @@ This page shows the current roadmap to releasing new features into the app, it m
 - Camera Support
 - Lost Connection Dialog
 
-# **v1.2** (In progress)
+# **v1.2** ([Shipped](https://github.com/andycb/AdventurerClientJS/releases/tag/v1.2.140))
 - Camera link does not show up on some printers
 - Performance issues with camera when app is left running (#34)
 - Eror logging
